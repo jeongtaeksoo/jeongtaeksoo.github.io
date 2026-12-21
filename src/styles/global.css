@@ -193,6 +193,10 @@ footer a { min-height: 44px; }
   footer { justify-content: space-between; column-gap: .5rem; font-size: .9rem; }
 }
 
+@media (max-width: 430px) {
+  footer svg { display: none; }
+}
+
 @media (max-width: 365px) {
   .page { --gutter: .85rem; width: 90%; }
   footer { font-size: .825rem; }
