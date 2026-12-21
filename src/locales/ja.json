@@ -7,8 +7,8 @@
   "contact": "連絡先",
   "email": "メール",
   "coffee": "面談予約",
-  "experience": "経歴と資格",
-  "projects": "活動と受賞歴",
+  "experience": "経歴",
+  "projects": "活動",
   "research": "臨床研究",
   "papers": "論文",
   "talks": "学会発表",
@@ -35,6 +35,10 @@
     ]
   },
   "activities": {
+    "yeobaek": [
+      "余白（Yeobaek）",
+      "「모두의 창업」第2期 第1ラウンド進出"
+    ],
     "film": [
       "懐かしい歌のように（그리운 노래처럼）",
       "2026年 青春礼賛映画祭で最優秀賞（国防部長官賞）を受賞。チーム hwiwasoo でAIを活用して制作した短編映画。"

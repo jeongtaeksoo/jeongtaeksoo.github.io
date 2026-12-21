@@ -7,8 +7,8 @@
   "contact": "연락처",
   "email": "이메일",
   "coffee": "커피챗",
-  "experience": "경력과 자격",
-  "projects": "활동과 수상",
+  "experience": "경력",
+  "projects": "활동",
   "research": "임상 연구",
   "papers": "논문",
   "talks": "학회 발표",
@@ -35,6 +35,10 @@
     ]
   },
   "activities": {
+    "yeobaek": [
+      "여백",
+      "모두의 창업 2기 1라운드 진출"
+    ],
     "film": [
       "그리운 노래처럼",
       "2026 청춘예찬 영화제 최우수상(국방부장관상) · 팀 hwiwasoo의 AI 단편 영화"

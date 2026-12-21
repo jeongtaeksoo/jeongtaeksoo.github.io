@@ -11,6 +11,7 @@ const experience = [
   { id: 'army', date: '2018.05 – 2020.01' },
 ]
 const activities = [
+  { id: 'yeobaek' },
   { id: 'film', href: 'https://www.youtube.com/watch?v=JcEJN785AcI' },
   { id: 'piuda', date: '2026.05' },
   { id: 'campus', href: 'https://medaicampus.kr/' },

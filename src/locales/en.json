@@ -8,7 +8,7 @@
   "email": "Email",
   "coffee": "Coffee chat",
   "experience": "Experience",
-  "projects": "Projects and awards",
+  "projects": "Activities",
   "research": "Clinical research",
   "papers": "Publications",
   "talks": "Presentations",
@@ -35,6 +35,10 @@
     ]
   },
   "activities": {
+    "yeobaek": [
+      "Yeobaek",
+      "Advanced to the first round of Startup for All, Cohort 2"
+    ],
     "film": [
       "Like a Longed-for Song",
       "2026 Ode to Youth Film Festival · Minister of National Defense Award for our team’s AI-assisted short film (hwiwasoo)"
