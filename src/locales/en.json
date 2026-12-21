@@ -1,0 +1,101 @@
+{
+  "name": "Taeksoo Jeong",
+  "alternateName": "정택수",
+  "bio": "I’m interested in how people live and how technology can make everyday life a little better.",
+  "language": "Language",
+  "skip": "Skip to content",
+  "contact": "Contact",
+  "email": "Email",
+  "coffee": "Coffee chat",
+  "work": "Selected work",
+  "yeobaek": "Yeobaek",
+  "yeobaekNote": "Startup for All · Cohort 2, round 1",
+  "lunit": "Lunit × OpenAI",
+  "lunitNote": "Medical AI hackathon · 8th in final benchmark",
+  "archive": "Experience and research",
+  "experience": "Experience and credentials",
+  "projects": "Projects and awards",
+  "research": "Clinical research",
+  "papers": "Publications",
+  "talks": "Presentations and posters",
+  "career": {
+    "skku": [
+      "Sungkyunkwan University",
+      "Clinical researcher, Intelligent Multimedia Research Center"
+    ],
+    "hospital": [
+      "International St. Mary’s Hospital, Catholic Kwandong University",
+      "Researcher and clinical research coordinator, Rehabilitation Medicine"
+    ],
+    "plcoskin": [
+      "Plcoskin",
+      "Freelance support for institutional review board submissions"
+    ],
+    "license": [
+      "Registered nurse license",
+      "Ministry of Health and Welfare, Republic of Korea"
+    ],
+    "army": [
+      "Republic of Korea Army",
+      "Medical corpsman"
+    ]
+  },
+  "activities": {
+    "film": [
+      "Like a Longed-for Song",
+      "2026 Ode to Youth Film Festival · Minister of National Defense Award for our team’s AI-assisted short film (hwiwasoo)"
+    ],
+    "piuda": [
+      "16th ICT Complex Global PIUDA Project",
+      "Seoul metropolitan area finalist with team hwiwasoo for a cognitive intervention project"
+    ],
+    "campus": [
+      "Medical AI Campus Supporters",
+      "Wrote a medical AI newsletter, answered questions and mentored a ToBeDoctor AI study group"
+    ]
+  },
+  "studies": {
+    "mci": [
+      "Cognitive rehabilitation for older adults with mild cognitive impairment",
+      "Coordinated a randomized controlled trial of the Zenicog® cognitive rehabilitation program."
+    ],
+    "stroke": [
+      "Cognitive rehabilitation after subacute stroke",
+      "Coordinated a multicenter randomized controlled trial of Zenicog® across study sites."
+    ],
+    "medilight": [
+      "Bladder volume in patients with neurogenic bladder",
+      "Contributed to a multicenter pilot comparing MEDiLight measurements with the volume of saline infused."
+    ],
+    "briefing": [
+      "Government digital health pilot",
+      "Led the interim Q&A with the Ministry of Health and Welfare and the Korea Health Industry Development Institute."
+    ]
+  },
+  "roles": {
+    "author": "Co-author",
+    "first": "Co-first author"
+  },
+  "article": "Read paper",
+  "abstracts": {
+    "mci": "We evaluated an AI-guided cognitive rehabilitation program that older adults with mild cognitive impairment could use independently at home.",
+    "sai": "We examined the relationship between short-latency afferent inhibition and cognitive test scores in older adults with mild cognitive impairment.",
+    "mobile": "We studied how people with stroke or mild cognitive impairment used a mobile rehabilitation program and where they encountered difficulties.",
+    "framework": "We designed a generative AI system that acts as a coach, teacher and companion in cognitive training for older adults, along with a protocol for evaluating it.",
+    "stroke": "We compared AI-guided remote cognitive rehabilitation with therapist-led rehabilitation for people after stroke in a multicenter randomized trial."
+  },
+  "osaka": "A Japan–Korea Comparison of Digital Cognitive Care for Extending Healthy Life Expectancy",
+  "formats": {
+    "symposium": "Joint symposium presentation",
+    "display": "E-poster exhibition",
+    "eposter": "E-poster",
+    "poster": "Poster"
+  },
+  "venues": {
+    "jkias": "JKIAS Autumn Conference · Osaka · 21 November 2026",
+    "wsc26": "18th World Stroke Congress · COEX, Seoul · 21–23 October 2026",
+    "karm26": "Korean Academy of Rehabilitation Medicine Spring Conference · Enford Hotel, Cheongju · 17–18 April 2026",
+    "wsc25": "17th World Stroke Congress · Barcelona, Spain · 22–24 October 2025",
+    "karm24": "52nd Korean Academy of Rehabilitation Medicine Autumn International Conference · The-K Hotel Seoul · 25–26 October 2024"
+  }
+}

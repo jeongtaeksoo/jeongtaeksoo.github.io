@@ -1,0 +1,92 @@
+{
+  "papers": [
+    {
+      "id": "mci",
+      "year": "2026",
+      "title": "AI-Driven Telerehabilitation for Older Adults with Mild Cognitive Impairment: A Randomized Controlled Trial",
+      "journal": "Frontiers in Neurology",
+      "authors": "Minsong Kim, Doo Young Kim, Taeksoo Jeong, Si-Woon Park*",
+      "role": "author",
+      "doi": "10.3389/fneur.2026.1813694"
+    },
+    {
+      "id": "sai",
+      "year": "2026",
+      "title": "Short-Latency Afferent Inhibition and Cognitive Function in Older Adults With Mild Cognitive Impairment: A Pilot Study",
+      "journal": "Brain & NeuroRehabilitation",
+      "authors": "Suebeen Kim, Taeksoo Jeong, Sangwook Park, Doo Young Kim*",
+      "role": "author",
+      "doi": "10.12786/bn.2026.19.e2"
+    },
+    {
+      "id": "mobile",
+      "year": "2025",
+      "title": "Artificial Intelligence-Guided Mobile Telerehabilitation for Individuals with Cognitive Impairment: A Feasibility Study",
+      "journal": "Annals of Rehabilitation Medicine",
+      "authors": "Suebeen Kim, Doo Young Kim, Si-Woon Park*, Namo Jeon, Taeksoo Jeong, Min-Soo Kang, Sangwook Park",
+      "role": "author",
+      "doi": "10.5535/arm.250060"
+    },
+    {
+      "id": "framework",
+      "year": "2025",
+      "title": "A Generative AI Framework for Cognitive Intervention in Older Adults: An Integrated Engineering Design and Clinical Protocol",
+      "journal": "Healthcare",
+      "authors": "Taeksoo Jeong†, Geonhwi Hwang†, Doo Young Kim*",
+      "role": "first",
+      "doi": "10.3390/healthcare13243225"
+    },
+    {
+      "id": "stroke",
+      "year": "2025",
+      "title": "AI-driven cognitive telerehabilitation for stroke: a randomized controlled trial",
+      "journal": "Frontiers in Neurology",
+      "authors": "Suebeen Kim, Si-Woon Park, Taeksoo Jeong, Min-Soo Kang, Doo Young Kim*",
+      "role": "author",
+      "doi": "10.3389/fneur.2025.1636017"
+    }
+  ],
+  "talks": [
+    {
+      "venue": "jkias",
+      "format": "symposium",
+      "authors": "Taeksoo Jeong, Geonhwi Hwang",
+      "href": "https://www.jkias.org/posts/59085085/"
+    },
+    {
+      "venue": "wsc26",
+      "format": "display",
+      "title": "Mapping Implementation Priorities in Stroke Cognitive Telerehabilitation to the Adaptive Coach–Teacher–Companion Framework",
+      "authors": "Taeksoo Jeong, Geonhwi Hwang, Suebin Kim, Jeongjin Oh",
+      "href": "https://doi.org/10.1177/17474930261484004"
+    },
+    {
+      "venue": "karm26",
+      "format": "poster",
+      "title": "AI-Driven Telerehabilitation for Older Adults with Mild Cognitive Impairment",
+      "authors": "Minsong Kim, Si-Woon Park, Doo Young Kim, Taeksoo Jeong",
+      "href": "https://www.karm.or.kr/workshop/?abyear=202601&mode=green_view&sid=6566"
+    },
+    {
+      "venue": "wsc25",
+      "format": "eposter",
+      "title": "Artificial Intelligence-Driven Cognitive Telerehabilitation for Stroke: A Randomized Controlled Trial",
+      "authors": "Suebeen Kim, Si-Woon Park, Taeksoo Jeong, Min-Soo Kang, Doo Young Kim",
+      "href": "https://doi.org/10.1177/17474930251371440"
+    },
+    {
+      "venue": "karm24",
+      "format": "poster",
+      "title": "Artificial Intelligence-Guided Mobile Telerehabilitation for Subjects with Cognitive Impairment",
+      "authors": "Namo Jeon, Doo Young Kim, Taeksoo Jeong, Sue Been Kim, Bum-Suk Lee, Min-Soo Kang, Si-Woon Park",
+      "href": "https://www.karm.or.kr/workshop/?abyear=202402&mode=green_view&sid=5985"
+    },
+    {
+      "venue": "karm24",
+      "format": "poster",
+      "title": "Predictive Value of Cognitive Function and ALT for Functional Ambulation Gain in MCA Stroke Patients",
+      "authors": "Namo Jeon, Taeksoo Jeong, Doo Young Kim",
+      "href": "https://www.karm.or.kr/workshop/202402/file/eposter/P-36.pdf"
+    }
+  ]
+}
