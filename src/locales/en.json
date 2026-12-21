@@ -1,18 +1,17 @@
 {
   "name": "Taeksoo Jeong",
   "alternateName": "정택수",
-  "bio": "I’m interested in how people live and how technology can make everyday life a little better.",
+  "description": "Experience, clinical research, publications and conference presentations by Taeksoo Jeong, RN.",
   "language": "Language",
   "skip": "Skip to content",
   "contact": "Contact",
   "email": "Email",
   "coffee": "Coffee chat",
-  "archive": "Experience and research",
-  "experience": "Experience and credentials",
+  "experience": "Experience",
   "projects": "Projects and awards",
   "research": "Clinical research",
   "papers": "Publications",
-  "talks": "Presentations and posters",
+  "talks": "Presentations",
   "career": {
     "skku": [
       "Sungkyunkwan University",
@@ -70,14 +69,6 @@
   "roles": {
     "author": "Co-author",
     "first": "Co-first author"
-  },
-  "article": "Read paper",
-  "abstracts": {
-    "mci": "We evaluated an AI-guided cognitive rehabilitation program that older adults with mild cognitive impairment could use independently at home.",
-    "sai": "We examined the relationship between short-latency afferent inhibition and cognitive test scores in older adults with mild cognitive impairment.",
-    "mobile": "We studied how people with stroke or mild cognitive impairment used a mobile rehabilitation program and where they encountered difficulties.",
-    "framework": "We designed a generative AI system that acts as a coach, teacher and companion in cognitive training for older adults, along with a protocol for evaluating it.",
-    "stroke": "We compared AI-guided remote cognitive rehabilitation with therapist-led rehabilitation for people after stroke in a multicenter randomized trial."
   },
   "osaka": "A Japan–Korea Comparison of Digital Cognitive Care for Extending Healthy Life Expectancy",
   "formats": {

@@ -1,6 +1,5 @@
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ChevronDown } from 'lucide-react'
 import ExternalLink from './ExternalLink'
 import { Papers, Talks } from './Publications'
 
@@ -31,8 +30,8 @@ function RecordList({ group, items }) {
         const [title, note] = t(group + '.' + id, { returnObjects: true })
         return (
           <li key={id}>
-            {date && <span className="date">{date}</span>}
             <strong>{href ? <ExternalLink href={href}>{title}</ExternalLink> : title}</strong>
+            {date && <span className="date">{date}</span>}
             <p>{note}</p>
           </li>
         )
@@ -41,53 +40,40 @@ function RecordList({ group, items }) {
   )
 }
 
-function Disclosure({ id, label, children }) {
+function Section({ id, label, children }) {
   return (
-    <details id={id}>
-      <summary>
-        <span>{label}</span>
-        <ChevronDown aria-hidden="true" className="toggle" strokeWidth={1.9} />
-      </summary>
+    <section id={id}>
+      <h2>{label}</h2>
       {children}
-    </details>
+    </section>
   )
-}
-
-// Bookmarks from the previous site can point inside a closed disclosure.
-function revealSection() {
-  const target = document.getElementById(window.location.hash.slice(1))
-  if (!target) return
-  for (let item = target.closest('details'); item; item = item.parentElement.closest('details')) {
-    item.open = true
-  }
-  target.scrollIntoView()
 }
 
 export default function Archive() {
   const { t } = useTranslation()
+
+  // On direct visits, the browser may look for the fragment before React mounts.
   useEffect(() => {
-    revealSection()
-    window.addEventListener('hashchange', revealSection)
-    return () => window.removeEventListener('hashchange', revealSection)
+    document.getElementById(window.location.hash.slice(1))?.scrollIntoView()
   }, [])
 
   return (
-    <Disclosure id="archive" label={t('archive')}>
-      <Disclosure id="timeline" label={t('experience')}>
+    <div id="archive">
+      <Section id="timeline" label={t('experience')}>
         <RecordList group="career" items={experience} />
-      </Disclosure>
-      <Disclosure id="capabilities" label={t('projects')}>
-        <RecordList group="activities" items={activities} />
-      </Disclosure>
-      <Disclosure id="research" label={t('research')}>
+      </Section>
+      <Section id="research" label={t('research')}>
         <RecordList group="studies" items={studies} />
-      </Disclosure>
-      <Disclosure id="publications" label={t('papers')}>
+      </Section>
+      <Section id="publications" label={t('papers')}>
         <Papers />
-      </Disclosure>
-      <Disclosure id="presentations" label={t('talks')}>
+      </Section>
+      <Section id="presentations" label={t('talks')}>
         <Talks />
-      </Disclosure>
-    </Disclosure>
+      </Section>
+      <Section id="capabilities" label={t('projects')}>
+        <RecordList group="activities" items={activities} />
+      </Section>
+    </div>
   )
 }
