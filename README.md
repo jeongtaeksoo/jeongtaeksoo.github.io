@@ -1,6 +1,6 @@
 # Taeksoo Jeong
 
-[jeongtaeksoo.github.io](https://jeongtaeksoo.github.io/) is my personal portfolio. It features selected projects and an expandable archive of my work in clinical research, publications and presentations.
+[jeongtaeksoo.github.io](https://jeongtaeksoo.github.io/) is my personal portfolio. It includes my profile, professional experience, research and publications.
 
 ## Development
 
@@ -15,7 +15,7 @@ The site uses React, Vite, plain CSS and i18next. The browser language sets the 
 
 ## Updating the portfolio
 
-Edit the text in `src/locales/`. Shared journal and conference records live in `src/publications.json`. The project links are in `src/App.jsx` and the career dates and research links are in `src/components/Archive.jsx`.
+Edit the text in `src/locales/`. Shared journal and conference records live in `src/publications.json`. Career dates and research links are in `src/components/Archive.jsx`.
 
 ## Verification and deployment
 

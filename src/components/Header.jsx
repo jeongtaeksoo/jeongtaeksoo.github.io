@@ -1,3 +1,4 @@
+import { ChevronDown, Globe } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
 const languages = { ko: '한국어', en: 'English', ja: '日本語' }
@@ -17,15 +18,16 @@ export default function Header() {
 
   return (
     <header>
-      <nav aria-label={t('language')}>
-        {Object.entries(languages).map(([lang, label]) => (
-          <button key={lang} type="button" lang={lang} title={label}
-            aria-pressed={i18n.resolvedLanguage === lang}
-            onClick={() => chooseLanguage(lang)}>
-            {lang.toUpperCase()}
-          </button>
-        ))}
-      </nav>
+      <label className="language">
+        <Globe aria-hidden="true" strokeWidth={1.6} />
+        <select aria-label={t('language')} value={i18n.resolvedLanguage}
+          onChange={event => chooseLanguage(event.target.value)}>
+          {Object.entries(languages).map(([lang, label]) => (
+            <option key={lang} lang={lang} value={lang}>{label}</option>
+          ))}
+        </select>
+        <ChevronDown aria-hidden="true" />
+      </label>
     </header>
   )
 }

@@ -5,11 +5,6 @@ import Hero from './components/Hero'
 import Archive from './components/Archive'
 import ExternalLink from './components/ExternalLink'
 
-const projects = [
-  { id: 'yeobaek', href: 'https://www.youtube.com/watch?v=PML4WwRbTGM' },
-  { id: 'lunit', href: 'https://www.rndcircle.io/corp-lunit-collabo' },
-]
-
 function App() {
   const { t, i18n } = useTranslation()
   const lang = i18n.resolvedLanguage
@@ -26,19 +21,11 @@ function App() {
       <Header />
       <main id="main-content">
         <Hero />
-        <section id="projects" aria-labelledby="work-title">
-          <h2 id="work-title">{t('work')}</h2>
-          {projects.map(({ id, href }) => (
-            <ExternalLink className="project" key={id} href={href}>
-              <strong>{t(id)}</strong>
-              <span>{t(id + 'Note')}</span>
-            </ExternalLink>
-          ))}
-        </section>
         <Archive />
       </main>
       <footer>
-        <span>© {new Date().getFullYear()} Taeksoo Jeong</span>
+        <ExternalLink href="https://www.linkedin.com/in/taeksoo-jeong-20685b296/">LinkedIn</ExternalLink>
+        <ExternalLink href="https://github.com/jeongtaeksoo">GitHub</ExternalLink>
         <ExternalLink href="https://orcid.org/0009-0001-1451-5457">ORCID</ExternalLink>
       </footer>
     </div>

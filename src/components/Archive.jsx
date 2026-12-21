@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Plus } from 'lucide-react'
+import { ChevronDown } from 'lucide-react'
 import ExternalLink from './ExternalLink'
 import { Papers, Talks } from './Publications'
 
@@ -46,7 +46,7 @@ function Disclosure({ id, label, children }) {
     <details id={id}>
       <summary>
         <span>{label}</span>
-        <Plus aria-hidden="true" className="toggle" strokeWidth={1.5} />
+        <ChevronDown aria-hidden="true" className="toggle" strokeWidth={1.9} />
       </summary>
       {children}
     </details>

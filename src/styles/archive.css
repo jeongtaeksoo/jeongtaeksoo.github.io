@@ -1,6 +1,6 @@
 #archive {
-  margin-top: 3.75em;
-  border-block: var(--rule);
+  margin-top: 3.15em;
+  border-top: var(--rule);
 }
 
 summary {
@@ -17,19 +17,19 @@ summary {
 
 summary::-webkit-details-marker { display: none; }
 #archive > summary {
-  font-size: 1.32em;
-  min-height: 2.78em;
-  letter-spacing: -.012em;
+  font-size: 1.12em;
+  min-height: 4em;
+  letter-spacing: -.025em;
 }
 
-.toggle { width: 1.12em; height: 1.12em; flex-shrink: 0; }
-details[open] > summary .toggle { transform: rotate(45deg); }
-#archive > details { border-top: 1px solid #e1e1e3; }
+.toggle { width: 1.2em; height: 1.2em; flex: none; color: var(--muted); }
+details[open] > summary .toggle { transform: rotate(180deg); }
+#archive > details { border-top: var(--rule); }
 #archive > details[open] > summary { color: var(--accent); }
 #archive > details > summary { min-height: 3.35em; }
 
 .records {
-  font-size: clamp(1rem, .94em, 1.16rem);
+  font-size: clamp(.97rem, .9em, 1.125rem);
   line-height: 1.55;
   padding: 0 0 1.25em 1.2em;
   list-style: none;
@@ -61,8 +61,8 @@ details[open] > summary .toggle { transform: rotate(45deg); }
 .authors b { font-weight: 650; color: #202024; }
 
 @media (max-width: 760px) {
-  #archive { margin-top: clamp(2rem, 6svh, 3.4rem); }
-  #archive > summary { font-size: 1.13em; min-height: 3em; }
+  #archive { margin-top: clamp(2rem, 6svh, 3rem); }
+  #archive > summary { font-size: 1.05em; min-height: 3.8em; }
   .records { padding-left: 0; }
   .date { float: none; margin: 0 0 .3em; }
 }
