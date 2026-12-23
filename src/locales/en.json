@@ -71,6 +71,7 @@
     ]
   },
   "roles": {
+    "corresponding": "Corresponding author",
     "author": "Co-author",
     "first": "Co-first author"
   },

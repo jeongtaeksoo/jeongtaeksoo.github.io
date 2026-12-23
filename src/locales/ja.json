@@ -71,6 +71,7 @@
     ]
   },
   "roles": {
+    "corresponding": "責任著者",
     "author": "共著者",
     "first": "共同筆頭著者"
   },

@@ -71,6 +71,7 @@
     ]
   },
   "roles": {
+    "corresponding": "교신저자",
     "author": "공저자",
     "first": "공동 제1저자"
   },
