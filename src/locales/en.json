@@ -49,8 +49,12 @@
     ],
     "campus": [
       "Medical AI Campus Supporters",
-      "Wrote a medical AI newsletter, answered questions and mentored a ToBeDoctor AI study group"
+      "Wrote for the Medical AI newsletter, answered questions and mentored a ToBeDoctor AI study group"
     ]
+  },
+  "newsletter": {
+    "adherence": "What helps patients stick with AI-based cognitive rehabilitation?",
+    "therapist": "Can AI replace a therapist?"
   },
   "studies": {
     "mci": [

@@ -14,7 +14,14 @@ const activities = [
   { id: 'yeobaek' },
   { id: 'film', href: 'https://www.youtube.com/watch?v=JcEJN785AcI' },
   { id: 'piuda', date: '2026.05' },
-  { id: 'campus', href: 'https://medaicampus.kr/' },
+  {
+    id: 'campus',
+    href: 'https://medaicampus.kr/',
+    articles: [
+      { id: 'adherence', date: '2026-11-27', href: 'https://stibee.com/api/v1.0/emails/share/gqgI5ZyH1OEvXITwfIZrDLOQ8qYcXQY' },
+      { id: 'therapist', date: '2026-10-29', href: 'https://stibee.com/api/v1.0/emails/share/p0iM60KhqhnN52tPqB8Px_CaMFDE0Fw' },
+    ],
+  },
 ]
 const studies = [
   { id: 'mci', href: 'https://cris.nih.go.kr/cris/search/detailSearch.do?seq=31040&search_page=L' },
@@ -23,17 +30,32 @@ const studies = [
   { id: 'briefing', date: '2024.11' },
 ]
 
+function NewsletterArticles({ articles }) {
+  const { t } = useTranslation()
+  return (
+    <ul className="newsletter">
+      {articles.map(({ id, date, href }) => (
+        <li key={id}>
+          <ExternalLink href={href} hrefLang="ko">{t('newsletter.' + id)}</ExternalLink>
+          <time dateTime={date}>{date.replaceAll('-', '.')}</time>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function RecordList({ group, items }) {
   const { t } = useTranslation()
   return (
     <ul className="records">
-      {items.map(({ id, href, date }) => {
+      {items.map(({ id, href, date, articles }) => {
         const [title, note] = t(group + '.' + id, { returnObjects: true })
         return (
           <li key={id}>
             <strong>{href ? <ExternalLink href={href}>{title}</ExternalLink> : title}</strong>
             {date && <span className="date">{date}</span>}
             <p>{note}</p>
+            {articles && <NewsletterArticles articles={articles} />}
           </li>
         )
       })}

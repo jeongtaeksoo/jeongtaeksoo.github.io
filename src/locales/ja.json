@@ -49,8 +49,12 @@
     ],
     "campus": [
       "Medical AI Campus サポーター",
-      "医療AIニュースレターの制作、質問への回答、ToBeDoctorのAI勉強会でのメンタリング"
+      "医療AIニュースレターへの寄稿、質問への回答、ToBeDoctorのAI勉強会でのメンタリング"
     ]
+  },
+  "newsletter": {
+    "adherence": "患者がAIを使った認知リハビリを続けるには何が必要か？",
+    "therapist": "AIはセラピストの代わりになれるか？"
   },
   "studies": {
     "mci": [

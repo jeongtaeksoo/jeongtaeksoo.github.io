@@ -49,8 +49,12 @@
     ],
     "campus": [
       "Medical AI Campus 서포터즈",
-      "의료 AI 뉴스레터 제작, 질의응답, 투비닥터 AI 스터디 멘토링"
+      "의료 AI 뉴스레터 기고, 질의응답, 투비닥터 AI 스터디 멘토링"
     ]
+  },
+  "newsletter": {
+    "adherence": "AI 인지재활, 환자가 꾸준히 쓰려면 무엇이 필요할까?",
+    "therapist": "AI가 치료사를 대신할 수 있을까?"
   },
   "studies": {
     "mci": [

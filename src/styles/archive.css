@@ -68,6 +68,22 @@ h2 {
   color: var(--muted);
 }
 
+.newsletter {
+  margin-top: .55rem;
+  padding-left: .9rem;
+  border-left: 2px solid #e2e3e6;
+  font-size: .9rem;
+}
+
+.newsletter li { grid-template-columns: 1fr auto; }
+.newsletter li + li { margin-top: .55rem; }
+.newsletter a { justify-self: start; font-weight: 500; text-wrap: balance; }
+.newsletter time {
+  color: var(--muted);
+  font-size: .83rem;
+  font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 830px) {
   #archive section { grid-template-columns: 1fr; gap: 1.3rem; padding-block: 1.8rem; }
   h2 { font-size: 1.2rem; }
